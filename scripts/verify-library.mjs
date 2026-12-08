@@ -86,7 +86,7 @@ async function verifyWorkspaceGraph() {
     if (manifest.license !== expectedLicense || manifest.type !== "module" || manifest.sideEffects !== false) {
       throw new Error(`${definition.name} must declare its exact package license, use ESM, and be side-effect free.`);
     }
-    if (manifest.engines?.node !== ">=24.18.0 <25") {
+    if (manifest.engines?.node !== ">=24.18.0 <27") {
       throw new Error(`${definition.name} must use the workspace's exact supported Node.js line.`);
     }
   }
